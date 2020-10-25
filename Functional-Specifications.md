@@ -1,0 +1,58 @@
+# Introduction
+## Project Overview
+StudArt is a website where less experienced artists can receive feedback on their artwork, and improve their performance.
+
+## PROBLEM STATEMENT
+The purpose of this project is to provide a platform where users can freely interact with each other, share their works, and build up a portfolio.
+## CUSTOMER
+
+## ASSUMPTIONS
+
+## DEPENDENCIES/ EXTERNAL SYSTEMS
+
+## DEFINITIONS AND ACRONYMS
+
+## GOALS
+
+
+# System Functions
+|**Ref#**|**Functions**|**Category**|**Attribute**|**Details & Boundary Constraints**|
+|-|-|-|-|-|
+|1.1|Register an account|Evident|||
+|1.2|Change password|Evident|||
+|1.3|Add description to users account|Evident|||
+|1.4|View list of tags user is subscribed to|Evident|||
+|1.5|View list of users user is subscribed to|Evident|||
+|1.6|Verify email adress|Hidden|||
+|1.7|||||
+||||||
+||||||
+|2.1|Upload media file|Evident|||
+|2.2|Add description to mediafile|Evident|||
+|2.3|Add comment|Evident|||
+|2.4|Rate mediafile of another user|Evident|||
+|2.5|Rate comment of another user|Evident|||
+|2.6|Add tags to mediafile|Evident|||
+|3.1|Browse main page|Evident|||
+|3.2|Browse available tags|Evident|||
+|3.3|Browse post history of another user|Evident|||
+|3.4|Subscribe to selected tag|Evident|||
+|3.5|Subscribe to selected user|Evident|||
+|3.6|Unsubscribe from selected tag|Evident|||
+|3.7|Unsubscribe from selected user|Evident|||
+||||||
+
+# System architecture
+
+# Use Case Model
+## List of actors
+## List of Use cases
+## Use Case Diagram
+## System Sequence Diagrams
+## User Interface
+
+# Conceptual Model
+### Revision Chart
+|**Version**	|**Primary Author**	|**Description of Version**	|**Date Completed**	|
+|-	|-	|-	|-	|
+|Draft	|oshipka	|Initial draft created for review comments  	|25.10  	|
