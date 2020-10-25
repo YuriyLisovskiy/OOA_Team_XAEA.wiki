@@ -4,12 +4,10 @@ StudArt is a website where less experienced artists can receive feedback on thei
 
 ## PROBLEM STATEMENT
 The purpose of this project is to provide a platform where users can freely interact with each other, share their works, and build up a portfolio.
-## CUSTOMER
-
-## ASSUMPTIONS
 
 ## DEPENDENCIES/ EXTERNAL SYSTEMS
-
+* Django
+* pytz
 ## DEFINITIONS AND ACRONYMS
 
 ## GOALS
@@ -24,9 +22,7 @@ The purpose of this project is to provide a platform where users can freely inte
 |1.4|View list of tags user is subscribed to|Evident|||
 |1.5|View list of users user is subscribed to|Evident|||
 |1.6|Verify email adress|Hidden|||
-|1.7|||||
-||||||
-||||||
+|1.7|Validate password restrictions|Hidden|||
 |2.1|Upload media file|Evident|||
 |2.2|Add description to mediafile|Evident|||
 |2.3|Add comment|Evident|||
@@ -46,7 +42,11 @@ The purpose of this project is to provide a platform where users can freely inte
 
 # Use Case Model
 ## List of actors
+* Admin
+* Registered user
+* Unregistered user
 ## List of Use cases
+
 ## Use Case Diagram
 ## System Sequence Diagrams
 ## User Interface
