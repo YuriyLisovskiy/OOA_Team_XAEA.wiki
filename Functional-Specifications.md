@@ -43,6 +43,9 @@ The purpose of this project is to provide a platform where users can freely inte
 
 # System architecture
 
+# Entity-relationship
+![Diagram](https://i.imgur.com/AboP6TM.png)
+
 # Use Case Model
 ## List of actors
 * Admin
