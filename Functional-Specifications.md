@@ -73,6 +73,7 @@ The purpose of this project is to provide a platform where users can freely inte
 ## Use Case Diagram
 ![Diagram](https://i.imgur.com/Z4UTKps.png)
 ## System Sequence Diagrams
+![Diagram](https://imgur.com/a/U6SEKwW)
 ## User Interface
 
 # Conceptual Model
