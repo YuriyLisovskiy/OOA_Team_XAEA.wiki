@@ -75,7 +75,9 @@ The purpose of this project is to provide a platform where users can freely inte
 ## System Sequence Diagrams
 ![Diagram](https://i.imgur.com/qxHGlKr.png)
 ## User Interface
-
+![Main page](https://i.imgur.com/ZBGrjPE.png)
+![User's page](https://i.imgur.com/24qMYT1.png)
+![Opened post](https://i.imgur.com/9zVtvMC.png)
 # Conceptual Model
 ### Revision Chart
 |**Version**	|**Primary Author**	|**Description of Version**	|**Date Completed**	|
