@@ -50,7 +50,27 @@ The purpose of this project is to provide a platform where users can freely inte
 * Registered user
 * Unregistered user
 ## List of Use cases
-
+* Register account
+* Add description
+* Change password
+* Sign in
+* Suspend account
+* View subscriptions
+* Create a new post
+* Add tags to post
+* Add a description to a post
+* Add media file(s) to a post
+* Add comment to another user's post
+* Edit comment
+* Remove comment
+* Edit description
+* Browse subscription feed
+* Browse popular tags
+* Subscribe to a tag
+* Unsubscribe from a tag
+* Subscribe to a user
+* Unsubscribe from a user
+* View a user's post history
 ## Use Case Diagram
 https://imgur.com/a/ielfETL
 ## System Sequence Diagrams
