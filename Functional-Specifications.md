@@ -8,6 +8,10 @@ The purpose of this project is to provide a platform where users can freely inte
 ## DEPENDENCIES/ EXTERNAL SYSTEMS
 * Django
 * pytz
+* Pillow
+* React
+* Redux
+* React-bootstrap
 ## DEFINITIONS AND ACRONYMS
 
 ## GOALS
@@ -48,6 +52,7 @@ The purpose of this project is to provide a platform where users can freely inte
 ## List of Use cases
 
 ## Use Case Diagram
+https://imgur.com/a/ielfETL
 ## System Sequence Diagrams
 ## User Interface
 
