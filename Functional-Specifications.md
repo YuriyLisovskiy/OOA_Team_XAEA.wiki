@@ -10,7 +10,6 @@ The purpose of this project is to provide a platform where users can freely inte
 * pytz
 * Pillow
 * React
-* Redux
 * React-bootstrap
 ## DEFINITIONS AND ACRONYMS
 
@@ -72,7 +71,7 @@ The purpose of this project is to provide a platform where users can freely inte
 * Unsubscribe from a user
 * View a user's post history
 ## Use Case Diagram
-https://imgur.com/a/ielfETL
+![Diagram](https://i.imgur.com/Z4UTKps.png)
 ## System Sequence Diagrams
 ## User Interface
 
@@ -81,3 +80,4 @@ https://imgur.com/a/ielfETL
 |**Version**	|**Primary Author**	|**Description of Version**	|**Date Completed**	|
 |-	|-	|-	|-	|
 |Draft	|oshipka	|Initial draft created for review comments  	|25.10  	|
+|Draft	|[YuriyLisovskiy](https://github.com/YuriyLisovskiy)	|Minor improvements  	|27.10  	|
