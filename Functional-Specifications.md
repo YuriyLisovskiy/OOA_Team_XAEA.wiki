@@ -73,12 +73,12 @@ The purpose of this project is to provide a platform where users can freely inte
 ## Use Case Diagram
 ![Diagram](https://i.imgur.com/Z4UTKps.png)
 ## System Sequence Diagrams
-![Diagram](https://imgur.com/a/U6SEKwW)
+![Diagram](https://i.imgur.com/qxHGlKr.png)
 ## User Interface
 
 # Conceptual Model
 ### Revision Chart
 |**Version**	|**Primary Author**	|**Description of Version**	|**Date Completed**	|
 |-	|-	|-	|-	|
-|Draft	|oshipka	|Initial draft created for review comments  	|25.10  	|
+|Draft	|[oshipka](https://github.com/oshipka)	|Initial draft created for review comments  	|25.10  	|
 |Draft	|[YuriyLisovskiy](https://github.com/YuriyLisovskiy)	|Minor improvements  	|27.10  	|
