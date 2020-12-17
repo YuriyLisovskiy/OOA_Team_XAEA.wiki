@@ -1,6 +1,6 @@
-* Storage
-* Resiliency Model
-* Security Model
-* Hosted Service
-* Telemetry
-* Monitoring
+* [Storage](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Storage)
+* [Resiliency Model](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Resiliency-Model)
+* [Security Model](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Security-Model)
+* [Hosted Service](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Hosted-Service)
+* [Telemetry](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Telemetry)
+* [Monitoring](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Monitoring)
