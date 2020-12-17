@@ -1,5 +1,3 @@
-Які стоять алерти
-
 Using tools provided by Google cloud service, we created three policies to monitor our web application. 
 
 First one monitors the uptime of our application and fires the alert if the app is down.
