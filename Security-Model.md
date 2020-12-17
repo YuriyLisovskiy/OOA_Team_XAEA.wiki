@@ -139,7 +139,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
 
@@ -147,7 +147,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An external agent interrupts data flowing across a trust boundary in either direction.</td>
 
@@ -155,7 +155,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -177,7 +177,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td>
 
@@ -185,7 +185,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser claims that it did not receive data from a process on the other side of the trust boundary. Consider using logging or auditing to record the source, time, and summary of the received data.</td>
 
@@ -193,7 +193,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -215,7 +215,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td>
 
@@ -223,7 +223,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser may be spoofed by an attacker and this may lead to data being sent to the attacker's target instead of Browser. Consider using a standard authentication mechanism to identify the external entity.</td>
 
@@ -231,7 +231,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -257,7 +257,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
 
@@ -265,7 +265,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application may be able to impersonate the context of Browser in order to gain additional privilege.</td>
 
@@ -273,7 +273,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -295,7 +295,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
 
@@ -303,7 +303,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An attacker may pass data into Web Application in order to change the flow of program execution within Web Application to the attacker's choosing.</td>
 
@@ -311,7 +311,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -333,7 +333,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
 
@@ -341,7 +341,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser may be able to remotely execute code for Web Application.</td>
 
@@ -349,7 +349,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -371,7 +371,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
 
@@ -379,7 +379,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An external agent interrupts data flowing across a trust boundary in either direction.</td>
 
@@ -387,7 +387,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -409,7 +409,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td>
 
@@ -417,7 +417,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If a dataflow contains JSON, JSON processing and hijacking threats may be exploited.</td>
 
@@ -425,7 +425,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -447,7 +447,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
 
@@ -455,7 +455,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application crashes, halts, stops or runs slowly; in all cases violating an availability metric.</td>
 
@@ -463,7 +463,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
@@ -485,7 +485,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-category" role="rowheader" tabindex="0">**Category:**</td>
+<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td>
 
@@ -493,7 +493,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-description" role="rowheader" tabindex="0">**Description:**</td>
+<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application claims that it did not receive data from a source outside the trust boundary. Consider using logging or auditing to record the source, time, and summary of the received data.</td>
 
@@ -501,7 +501,7 @@ Threat model
 
 <tr>
 
-<td id="threat-title-justification" role="rowheader" tabindex="0">**Justification:**</td>
+<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
 
 <td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
 
