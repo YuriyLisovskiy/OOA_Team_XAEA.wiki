@@ -1,1 +1,1 @@
-Модель даних, модель бази даних
+![Database model diagram](https://i.imgur.com/mZUbdeK.jpg)
