@@ -16,3 +16,5 @@ Web API and React application are deployed to [Cloud Run](https://cloud.google.c
 Also, we used the database instance with a secured connection (signed SSL certificate provided by [Cloud SQL](https://cloud.google.com/sql)). An instance has two users: `postgres` (root) and `web-api` (client for backend application).
 
 Here is a link for visiting our site: [StudArt](https://studart-frontend-oabbs5w3za-uc.a.run.app/artworks).
+
+[< Security Model](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Security-Model) | [Telemetry >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Telemetry)
