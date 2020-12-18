@@ -512,3 +512,5 @@ Threat model
 </table>
 
 </div>
+
+[< Resiliency Model](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Resiliency-Model) | [Hosted Service >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Hosted-Service)
