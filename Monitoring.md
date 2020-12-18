@@ -14,3 +14,5 @@ Below are shown the examples of notifications and emails through which we are no
 <img height="900" src="https://i.imgur.com/7e9vdPy.jpg" alt="Incidents report in app"/>
 <img src="https://i.imgur.com/KIe4l5E.jpg" alt="Email notification about incident"/>
 <img src="https://i.imgur.com/RhgCJPg.jpg" alt="Email notification that incident was resolved"/>
+
+[< Telemetry](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Telemetry)
