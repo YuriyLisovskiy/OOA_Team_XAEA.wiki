@@ -19,19 +19,32 @@
 
 ## Discover
 
-|Interaction ID| Interaction Name | Failure Short Name | Failure Description | Response |
-|-|-|-|-|-|
-|1|User - SPA application|Latency: too slow|Due to instance scaling container is shut down when not in use.|Wait...|
-|2|Components - Services|Incorrectness: Invalid data|User entered forbidden symbols in a tag.|User is notified and forced to enter proper data|
-|2|Components - Services|Incorrectness: Invalid data|User didn't enter a description.|User is notified and forced to enter proper data|
-|2|Components - Services|Incorrectness: Invalid data|User didn't upload any images.|User is notified and forced to enter proper data|
-|4|User service - Core app|Non-existence: Resource|May fail when trying to view nonexistent user account|Show user a 404 page|
-|6|Artwork service - Artwork app (Artwork module)|Non-existence: Resource|May fail when trying to view nonexistent artwork|Show user a 404 page|
-|10|User module - Register interface|Incorrectness: Invalid data|User entered an invalid password, username, or e-mail.|User is notified and given another try.|
-|11|User module - Login interface|Bad auth: Authentication|Entered incorrect credentials|Show user "Bad credentials message" and allow him to retry|
-|12|User module - Refresh token interface|Bad auth: Authentication|If a refresh token is expired new access token cannot be obtained|User is notified that he is not logged in. |
+|No|Interaction ID| Interaction Name | Failure Short Name | Failure Description | Response |
+|-|-|-|-|-|-|
+|1|1|User - SPA application|Latency: too slow|Due to instance scaling container is shut down when not in use.|Wait...|
+|2|2|Components - Services|Incorrectness: Invalid data|User entered forbidden symbols in a tag.|User is notified and forced to enter proper data|
+|3|2|Components - Services|Incorrectness: Invalid data|User didn't enter a description.|User is notified and forced to enter proper data|
+|4|2|Components - Services|Incorrectness: Invalid data|User didn't upload any images.|User is notified and forced to enter proper data|
+|5|4|User service - Core app|Non-existence: Resource|May fail when trying to view nonexistent user account|Show user a 404 page|
+|6|6|Artwork service - Artwork app (Artwork module)|Non-existence: Resource|May fail when trying to view nonexistent artwork|Show user a 404 page|
+|7|10|User module - Register interface|Incorrectness: Invalid data|User entered an invalid password, username, or e-mail.|User is notified and given another try.|
+|8|11|User module - Login interface|Bad auth: Authentication|Entered incorrect credentials|Show user "Bad credentials message" and allow him to retry|
+|9|12|User module - Refresh token interface|Bad auth: Authentication|If a refresh token is expired new access token cannot be obtained|User is notified that he is not logged in. |
 
 ## Rate
+
+|№|Effects|Portion affected|Detection|Resolution|Likelihood|Risk|
+|-|-|-|-|-|-|-|
+|1|Minor impairment|Less than 2%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:yellow">██</span>|
+|2|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
+|3|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
+|4|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
+|5|||||||
+|6|||||||
+|7|||||||
+|8|||||||
+|9|||||||
+
 ## Act
 
 [< Storage](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Storage) | [Security Model >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Security-Model)
