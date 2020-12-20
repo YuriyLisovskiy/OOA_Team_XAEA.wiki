@@ -4,7 +4,7 @@
 
 | **ID** | **Interaction** | **Interaction description** |
 | - | - | - |
-| 1 | User - SPA application | All of the user's interactions with the web-site. |
+| 1 | User - SPA application | All of the user's interactions with the website. |
 | 2 | Components - Services | Components use services to connect with the backend. |
 | 3 | User service - Authentication app | User service connects with the authentication app to handle registration, login, and refresh token. |
 | 4 | User service - Core app | User service connects with the core app to handle user interactions - subscriptions, blocks; and admin actions - bans, deletions. |
@@ -21,7 +21,15 @@
 
 |Interaction ID| Interaction Name | Failure Short Name | Failure Description | Response |
 |-|-|-|-|-|
-||||||
+|1|User - SPA application|Latency: too slow|Due to instance scaling container is shut down when not in use.|Wait...|
+|2|Components - Services|Incorrectness: Invalid data|User entered forbidden symbols in a tag.|User is notified and forced to enter proper data|
+|2|Components - Services|Incorrectness: Invalid data|User didn't enter a description.|User is notified and forced to enter proper data|
+|2|Components - Services|Incorrectness: Invalid data|User didn't upload any images.|User is notified and forced to enter proper data|
+|4|User service - Core app|Non-existence: Resource|May fail when trying to view nonexistent user account|Show user a 404 page|
+|6|Artwork service - Artwork app (Artwork module)|Non-existence: Resource|May fail when trying to view nonexistent artwork|Show user a 404 page|
+|10|User module - Register interface|Incorrectness: Invalid data|User entered an invalid password, username, or e-mail.|User is notified and given another try.|
+|11|User module - Login interface|Bad auth: Authentication|Entered incorrect credentials|Show user "Bad credentials message" and allow him to retry|
+|12|User module - Refresh token interface|Bad auth: Authentication|If a refresh token is expired new access token cannot be obtained|User is notified that he is not logged in. |
 
 ## Rate
 ## Act
