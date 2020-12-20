@@ -35,15 +35,15 @@
 
 |№|Effects|Portion affected|Detection|Resolution|Likelihood|Risk|
 |-|-|-|-|-|-|-|
-|1|Minor impairment|Less than 2%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:yellow">██</span>|
-|2|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
-|3|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
-|4|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|<span style="color:green">██</span>|
-|5|||||||
-|6|||||||
-|7|||||||
-|8|||||||
-|9|||||||
+|1|Minor impairment|Less than 2%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓▓▓░░|
+|2|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
+|3|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
+|4|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
+|5|Major impairment|Less than 2%|Less than 5 minutes|Less than 5 minutes|Multiple times a year|▓▓▓▓▓|
+|6|Major impairment|Less than 2%|Less than 5 minutes|Less than 5 minutes|Multiple times a year|▓▓▓▓▓|
+|7|Minor impairment|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
+|8|Minor impairment|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
+|9|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|Multiple times a month|▓░░░░|
 
 ## Act
 
