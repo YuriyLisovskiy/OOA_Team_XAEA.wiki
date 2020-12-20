@@ -1,3 +1,29 @@
-RMA CID
+## Pre-work
+
+![CID?](https://i.imgur.com/AmOwxdW.jpg)
+
+| **ID** | **Interaction** | **Interaction description** |
+| - | - | - |
+| 1 | User - SPA application | All of the user's interactions with the web-site. |
+| 2 | Components - Services | Components use services to connect with the backend. |
+| 3 | User service - Authentication app | User service connects with the authentication app to handle registration, login, and refresh token. |
+| 4 | User service - Core app | User service connects with the core app to handle user interactions - subscriptions, blocks; and admin actions - bans, deletions. |
+| 5 | Comment service - Artwork app (Comment module)  | Comment service uses comment module to handle comment creations, editing, or deletions. |
+| 6 | Artwork service - Artwork app (Artwork module) | Artwork service uses artwork module to handle artwork creations, editing, or deletions.|
+| 7 | Artwork app - Database | Artwork app connects to the database to perform artwork and comment creations, editing, or deletions, and to perform tag and image creation. |
+| 8 | Core app - Database | Core app connects to the database to perform user edits. |
+| 9 | Authentication app - Database | Auth app connects to the database to create a user and to perform authentication. |
+| 10 | User module - Register interface | Register interface is used to create new users. |
+| 11 | User module - Login interface | Login interface dispatches tokens based on login credentials. |
+| 12 | User module - Refresh token interface | Refresh token interface renews tokens without credentials reentry. |
+
+## Discover
+
+|Interaction ID| Interaction Name | Failure Short Name | Failure Description | Response |
+|-|-|-|-|-|
+||||||
+
+## Rate
+## Act
 
 [< Storage](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Storage) | [Security Model >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Security-Model)
