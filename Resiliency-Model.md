@@ -45,8 +45,5 @@
 |8|Minor impairment|More than 50%|Less than 5 minutes|Less than 5 minutes|More than once a month|▓░░░░|
 |9|No noticeable effect|More than 50%|Less than 5 minutes|Less than 5 minutes|Multiple times a month|▓░░░░|
 
-## Act
-
-┻━┻︵ \(°□°)/ ︵ ┻━┻
 
 [< Storage](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Storage) | [Security Model >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Security-Model)
