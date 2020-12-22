@@ -1,516 +1,188 @@
-Threat model
-# Threat Modeling Report
+<body><h1 class="title" tabindex="0">Threat Modeling Report</h1><span tabindex="0">
+          Created on 22.12.2020 16:15:29
+<h3 tabindex="0">Threat Model Summary:</h3><table><tr tabindex="0" role="row"><td>Not Started</td><td>0</td></tr><tr tabindex="0" role="row"><td>Not Applicable</td><td>7</td></tr><tr tabindex="0" role="row"><td>Needs Investigation</td><td>1</td></tr><tr tabindex="0" role="row"><td>Mitigation Implemented</td><td>50</td></tr><tr tabindex="0" role="row"><td>Total</td><td>58</td></tr><tr tabindex="0" role="row"><td>Total Migrated</td><td>0</td></tr></table><p class="bugtrack" /><hr /><h2 tabindex="0">
+            Diagram:</h2><img tabindex="0" src="https://i.imgur.com/DDVDFDW.png" alt="Diagram 1 diagram screenshot&#xA;            " /><h3 tabindex="0">Diagram Summary:
+          </h3><table><tr tabindex="0" role="row"><td>Not Started</td><td>0</td></tr><tr tabindex="0" role="row"><td>Not Applicable</td><td>7</td></tr><tr tabindex="0" role="row"><td>Needs Investigation</td><td>1</td></tr><tr tabindex="0" role="row"><td>Mitigation Implemented</td><td>50</td></tr><tr tabindex="0" role="row"><td>Total</td><td>58</td></tr><tr tabindex="0" role="row"><td>Total Migrated</td><td>0</td></tr></table><h3 tabindex="0">
+      Interaction: HTTPS</h3><img tabindex="0" src="https://i.imgur.com/lpP12kT.png" alt="HTTPS interaction screenshot&#xA;      " /><div class="threat"><h4 tabindex="0" id="&#xA;          t1"><span>1. An adversary can perform action on behalf of other user due to lack of controls against cross domain requests</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial of Service</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Failure to restrict requests originating from third party domains may result in unauthorized actions or access of data</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t2"><span>2. An adversary may bypass critical steps or perform actions on behalf of other users (victims) due to improper validation logic</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Failure to restrict the privileges and access rights to the application to individuals who require the privileges or access rights may result into unauthorized use of data due to inappropriate rights settings and validation.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t3"><span>3. An adversary can reverse weakly encrypted or hashed content</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can reverse weakly encrypted or hashed content</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t4"><span>4. An adversary may gain access to sensitive data from log files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to sensitive data from log files</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t5"><span>5. An adversary may gain access to unmasked sensitive data such as credit card numbers</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to unmasked sensitive data such as credit card numbers</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t6"><span>6. An adversary can gain access to certain pages or the site as a whole.</span> 
+        [State: Mitigation Implemented] 
+        [Priority: Medium] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Robots.txt is often found in your site's root directory and exists to regulate the bots that crawl your site. This is where you can grant or deny permission to all or some specific search engine robots to access certain pages or your site as a whole. The standard for this file was developed in 1994 and is known as the Robots Exclusion Standard or Robots Exclusion Protocol. Detailed info about the robots.txt protocol can be found at robotstxt.org.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t7"><span>7. An adversary can gain access to sensitive data by sniffing traffic to Web Application</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may conduct man in the middle attack and downgrade TLS connection to clear text protocol, or forcing browser communication to pass through a proxy server that he controls. This may happen because the application may use mixed content or HTTP Strict Transport Security policy is not ensured.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t8"><span>8. An adversary can gain access to sensitive information through error messages</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to sensitive data such as the following, through verbose error messages - Server names  - Connection strings  - Usernames  - Passwords  - SQL procedures  - Details of dynamic SQL failures  - Stack trace and lines of code  - Variables stored in memory  - Drive and folder locations  - Application install points  - Host configuration settings  - Other internal application details</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t9"><span>9. An adversary may gain access to sensitive data from uncleared browser cache</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to sensitive data from uncleared browser cache</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t10"><span>10. Attacker can deny the malicious act and remove the attack foot prints leading to repudiation issues</span> 
+        [State: Mitigation Implemented] 
+        [Priority: Medium] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Proper logging of all security events and user actions builds traceability in a system and denies any possible repudiation issues. In the absence of proper auditing and logging controls, it would become impossible to implement any accountability in a system</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t11"><span>11. An adversary can get access to a user's session due to improper logout and timeout</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">The session cookies is the identifier by which the server knows the identity of current user for each incoming request. If the attacker is able to steal the user token he would be able to access all user data and perform all actions on behalf of user.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t12"><span>12. An adversary can get access to a user's session due to insecure coding practices</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">The session cookies is the identifier by which the server knows the identity of current user for each incoming request. If the attacker is able to steal the user token he would be able to access all user data and perform all actions on behalf of user.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t13"><span>13. An adversary can spoof the target web application due to insecure TLS certificate configuration</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Ensure that TLS certificate parameters are configured with correct values</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t14"><span>14. An adversary can steal sensitive data like user credentials</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Attackers can exploit weaknesses in system to steal user credentials. Downstream and upstream components are often accessed by using credentials stored in configuration stores. Attackers may steal the upstream or downstream component credentials. Attackers may steal credentials if, Credentials are stored and sent in clear text, Weak input validation coupled with dynamic sql queries, Password retrieval mechanism are poor,</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t15"><span>15. Attackers can steal user session cookies due to insecure cookie attributes</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">The session cookies is the identifier by which the server knows the identity of current user for each incoming request. If the attacker is able to steal the user token he would be able to access all user data and perform all actions on behalf of user.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t16"><span>16. An adversary can create a fake website and launch phishing attacks</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Phishing is attempted to obtain sensitive information such as usernames, passwords, and credit card details (and sometimes, indirectly, money), often for malicious reasons, by masquerading as a Web Server which is a trustworthy entity in electronic communication</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t17"><span>17. An adversary may spoof Browser and gain access to Web Application</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If proper authentication is not in place, an adversary can spoof a source process or external entity and gain unauthorized access to the Web Application</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t18"><span>18. An adversary can deface the target web application by injecting malicious code or uploading dangerous files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Website defacement is an attack on a website where the attacker changes the visual appearance of the site or a webpage.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t19"><span>19. An attacker steals messages off the network and replays them in order to steal a user's session</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An attacker steals messages off the network and replays them in order to steal a user's session</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t20"><span>20. An adversary can gain access to sensitive data by performing SQL injection through Web App</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">SQL injection is an attack in which malicious code is inserted into strings that are later passed to an instance of SQL Server for parsing and execution. The primary form of SQL injection consists of direct insertion of code into user-input variables that are concatenated with SQL commands and executed. A less direct attack injects malicious code into strings that are destined for storage in a table or as metadata. When the stored strings are subsequently concatenated into a dynamic SQL command, the malicious code is executed.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t21"><span>21. An adversary can gain access to sensitive data stored in Web App's config files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to the config files. and if sensitive data is stored in it, it would be compromised.</td></tr></table></div><br /><h3 tabindex="0">
+      Interaction: HTTPS</h3><img tabindex="0" src="https://i.imgur.com/qmO3tgY.png" alt="HTTPS interaction screenshot&#xA;      " /><div class="threat"><h4 tabindex="0" id="&#xA;          t22"><span>22. An adversary may gain unauthorized access to Web API due to poor access control checks</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain unauthorized access to Web API due to poor access control checks</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t23"><span>23. An adversary may gain unauthorized access to data on host machines</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain unauthorized access to data on host machines</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t24"><span>24. An adversary may gain elevated privileges and execute malicious code on host machines</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If an application runs under a high-privileged account, it may provide an opportunity for an adversary to gain elevated privileges and execute malicious code on host machines. E.g., If the developed executable runs under the logged-in user's identity and the user has admin rights on the machine, the executable will be running with administrator privileges. Any unnoticed vulnerability in the application could be used by adversaries to execute malicious code on the host machines that run the application.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t25"><span>25. An adversary can gain access to sensitive information from an API through error messages</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to sensitive data such as the following, through verbose error messages - Server names - Connection strings - Usernames - Passwords - SQL procedures - Details of dynamic SQL failures - Stack trace and lines of code - Variables stored in memory - Drive and folder locations - Application install points - Host configuration settings - Other internal application details</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t26"><span>26. An adversary may gain access to sensitive data stored on host machines</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to sensitive data stored on host machines</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t27"><span>27. An adversary can gain access to sensitive data by sniffing traffic to Web API</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to sensitive data by sniffing traffic to Web API</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t28"><span>28. An adversary can gain access to sensitive data stored in Web API's config files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: Medium] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to the config files. and if sensitive data is stored in it, it would be compromised.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t29"><span>29. Attacker can deny a malicious act on an API leading to repudiation issues</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Attacker can deny a malicious act on an API leading to repudiation issues</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t30"><span>30. An adversary may spoof StudArt.SPA and gain access to Web API</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If proper authentication is not in place, an adversary can spoof a source process or external entity and gain unauthorized access to the Web Application</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t31"><span>31. An adversary may inject malicious inputs into an API and affect downstream processes</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may inject malicious inputs into an API and affect downstream processes</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t32"><span>32. An adversary may spread malware, steal or tamper data due to lack of endpoint protection on devices</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may spread malware, steal or tamper data due to lack of endpoint protection on devices. Scenarios such as stealing a user's laptop and extracting data from hard disk, luring users to install malware, exploit unpatched OS etc.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t33"><span>33. An adversary may reverse engineer deployed binaries</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may reverse engineer deployed binaries</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t34"><span>34. An adversary may tamper deployed binaries</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may tamper deployed binaries</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t35"><span>35. An adversary can gain access to sensitive data by performing SQL injection through Web API</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">SQL injection is an attack in which malicious code is inserted into strings that are later passed to an instance of SQL Server for parsing and execution. The primary form of SQL injection consists of direct insertion of code into user-input variables that are concatenated with SQL commands and executed. A less direct attack injects malicious code into strings that are destined for storage in a table or as metadata. When the stored strings are subsequently concatenated into a dynamic SQL command, the malicious code is executed.</td></tr></table></div><br /><h3 tabindex="0">
+      Interaction: HTTPS</h3><img tabindex="0" src="https://i.imgur.com/XrjUHyA.png" alt="HTTPS interaction screenshot&#xA;      " /><div class="threat"><h4 tabindex="0" id="&#xA;          t36"><span>36. An adversary may gain unauthorized access to data on host machines</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain unauthorized access to data on host machines</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t37"><span>37. An adversary may gain elevated privileges and execute malicious code on host machines</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If an application runs under a high-privileged account, it may provide an opportunity for an adversary to gain elevated privileges and execute malicious code on host machines. E.g., If the developed executable runs under the logged-in user's identity and the user has admin rights on the machine, the executable will be running with administrator privileges. Any unnoticed vulnerability in the application could be used by adversaries to execute malicious code on the host machines that run the application.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t38"><span>38. An adversary can reverse weakly encrypted or hashed content</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can reverse weakly encrypted or hashed content</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t39"><span>39. An adversary may gain access to sensitive data from log files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to sensitive data from log files</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t40"><span>40. An adversary may gain access to sensitive data stored on host machines</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may gain access to sensitive data stored on host machines</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t41"><span>41. An adversary can gain access to sensitive information through error messages</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to sensitive data such as the following, through verbose error messages - Server names  - Connection strings  - Usernames  - Passwords  - SQL procedures  - Details of dynamic SQL failures  - Stack trace and lines of code  - Variables stored in memory  - Drive and folder locations  - Application install points  - Host configuration settings  - Other internal application details</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t42"><span>42. Attacker can deny the malicious act and remove the attack foot prints leading to repudiation issues</span> 
+        [State: Mitigation Implemented] 
+        [Priority: Medium] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Proper logging of all security events and user actions builds traceability in a system and denies any possible repudiation issues. In the absence of proper auditing and logging controls, it would become impossible to implement any accountability in a system</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t43"><span>43. An adversary can spoof the target web application due to insecure TLS certificate configuration</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Ensure that TLS certificate parameters are configured with correct values</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t44"><span>44. An adversary can steal sensitive data like user credentials</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Attackers can exploit weaknesses in system to steal user credentials. Downstream and upstream components are often accessed by using credentials stored in configuration stores. Attackers may steal the upstream or downstream component credentials. Attackers may steal credentials if, Credentials are stored and sent in clear text, Weak input validation coupled with dynamic sql queries, Password retrieval mechanism are poor,</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t45"><span>45. An adversary can create a fake website and launch phishing attacks</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Phishing is attempted to obtain sensitive information such as usernames, passwords, and credit card details (and sometimes, indirectly, money), often for malicious reasons, by masquerading as a Web Server which is a trustworthy entity in electronic communication</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t46"><span>46. An adversary may spoof StudArt.API and gain access to Web Application</span> 
+        [State: Not Applicable] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If proper authentication is not in place, an adversary can spoof a source process or external entity and gain unauthorized access to the Web Application</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t47"><span>47. An adversary may spread malware, steal or tamper data due to lack of endpoint protection on devices</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may spread malware, steal or tamper data due to lack of endpoint protection on devices. Scenarios such as stealing a user's laptop and extracting data from hard disk, luring users to install malware, exploit unpatched OS etc.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t48"><span>48. An adversary may reverse engineer deployed binaries</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may reverse engineer deployed binaries</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t49"><span>49. An adversary may tamper deployed binaries</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may tamper deployed binaries</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t50"><span>50. An adversary can gain access to sensitive data by performing SQL injection through Web App</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">SQL injection is an attack in which malicious code is inserted into strings that are later passed to an instance of SQL Server for parsing and execution. The primary form of SQL injection consists of direct insertion of code into user-input variables that are concatenated with SQL commands and executed. A less direct attack injects malicious code into strings that are destined for storage in a table or as metadata. When the stored strings are subsequently concatenated into a dynamic SQL command, the malicious code is executed.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t51"><span>51. An adversary can gain access to sensitive data stored in Web App's config files</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can gain access to the config files. and if sensitive data is stored in it, it would be compromised.</td></tr></table></div><br /><h3 tabindex="0">
+      Interaction: Update</h3><img tabindex="0" src="https://i.imgur.com/SBHgIxF.png" alt="Update interaction screenshot&#xA;      " /><div class="threat"><h4 tabindex="0" id="&#xA;          t52"><span>52. An adversary can gain unauthorized access to database due to lack of network access protection</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If there is no restriction at network or host firewall level, to access the database then anyone can attempt to connect to the database from an unauthorized location</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t53"><span>53. An adversary can gain unauthorized access to database due to loose authorization rules</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation of Privileges</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Database access should be configured with roles and privilege based on least privilege and need to know principle.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t54"><span>54. An adversary can gain access to sensitive PII or HBI data in database</span> 
+        [State: Needs Investigation] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Additional controls like Transparent Data Encryption, Column Level Encryption, EKM etc. provide additional protection mechanism to high value PII or HBI data.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t55"><span>55. An adversary can gain access to sensitive data by performing SQL injection</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Information Disclosure</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">SQL injection is an attack in which malicious code is inserted into strings that are later passed to an instance of SQL Server for parsing and execution. The primary form of SQL injection consists of direct insertion of code into user-input variables that are concatenated with SQL commands and executed. A less direct attack injects malicious code into strings that are destined for storage in a table or as metadata. When the stored strings are subsequently concatenated into a dynamic SQL command, the malicious code is executed.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t56"><span>56. An adversary can deny actions on database due to lack of auditing</span> 
+        [State: Mitigation Implemented] 
+        [Priority: Medium] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Proper logging of all security events and user actions builds traceability in a system and denies any possible repudiation issues. In the absence of proper auditing and logging controls, it would become impossible to implement any accountability in a system.</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t57"><span>57. An adversary can tamper critical database securables and deny the action</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary can tamper critical database securables and deny the action</td></tr></table></div><div class="threat"><h4 tabindex="0" id="&#xA;          t58"><span>58. An adversary may leverage the lack of monitoring systems and trigger anomalous traffic to database</span> 
+        [State: Mitigation Implemented] 
+        [Priority: High] 
+        </h4><table role="grid"><tr><td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td></tr><tr><td id="threat-title-description" role="rowheader" tabindex="0"><b>Description:</b></td><td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An adversary may leverage the lack of intrusion detection and prevention  of anomalous database activities and  trigger anomalous traffic to database</td></tr></table></div><br /></body>
 
-<span tabindex="0">Created on 17.12.2020 14:47:22</span>
 
-### Threat Model Summary:
 
-<table>
-
-<tbody>
-
-<tr tabindex="0" role="row">
-
-<td>Not Started</td>
-
-<td>0</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Not Applicable</td>
-
-<td>1</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Needs Investigation</td>
-
-<td>5</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Mitigation Implemented</td>
-
-<td>4</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Total</td>
-
-<td>10</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Total Migrated</td>
-
-<td>0</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-* * *
-
-## Diagram: Diagram 1
-
-![Diagram 1 diagram screenshot](https://i.imgur.com/pg5T5nx.png)
-
-### Diagram 1 Diagram Summary:
-
-<table>
-
-<tbody>
-
-<tr tabindex="0" role="row">
-
-<td>Not Started</td>
-
-<td>0</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Not Applicable</td>
-
-<td>1</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Needs Investigation</td>
-
-<td>5</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Mitigation Implemented</td>
-
-<td>4</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Total</td>
-
-<td>10</td>
-
-</tr>
-
-<tr tabindex="0" role="row">
-
-<td>Total Migrated</td>
-
-<td>0</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-### Interaction: HTTPS
-
-![HTTPS interaction screenshot](https://i.imgur.com/e0aXpgz.png)
-
-<div class="threat">
-
-#### <span>1\. Data Flow HTTPS Is Potentially Interrupted</span> [State: Needs Investigation] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An external agent interrupts data flowing across a trust boundary in either direction.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>2\. External Entity Browser Potentially Denies Receiving Data</span> [State: Needs Investigation] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category:</b></td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser claims that it did not receive data from a process on the other side of the trust boundary. Consider using logging or auditing to record the source, time, and summary of the received data.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>3\. Spoofing of the Browser External Destination Entity</span> [State: Not Applicable] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Spoofing</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser may be spoofed by an attacker and this may lead to data being sent to the attacker's target instead of Browser. Consider using a standard authentication mechanism to identify the external entity.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-### Interaction: HTTPS
-
-![HTTPS interaction screenshot](https://i.imgur.com/LQOdB9I.png)
-
-<div class="threat">
-
-#### <span>4\. Elevation Using Impersonation</span> [State: Mitigation Implemented] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application may be able to impersonate the context of Browser in order to gain additional privilege.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>5\. Elevation by Changing the Execution Flow in Web Application</span> [State: Mitigation Implemented] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An attacker may pass data into Web Application in order to change the flow of program execution within Web Application to the attacker's choosing.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>6\. Web Application May be Subject to Elevation of Privilege Using Remote Code Execution</span> [State: Mitigation Implemented] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Elevation Of Privilege</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Browser may be able to remotely execute code for Web Application.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>7\. Data Flow HTTPS Is Potentially Interrupted</span> [State: Needs Investigation] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">An external agent interrupts data flowing across a trust boundary in either direction.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>8\. JavaScript Object Notation Processing</span> [State: Needs Investigation] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Tampering</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">If a dataflow contains JSON, JSON processing and hijacking threats may be exploited.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>9\. Potential Process Crash or Stop for Web Application</span> [State: Mitigation Implemented] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Denial Of Service</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application crashes, halts, stops or runs slowly; in all cases violating an availability metric.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
-
-<div class="threat">
-
-#### <span>10\. Potential Data Repudiation by Web Application</span> [State: Needs Investigation] [Priority: High]
-
-<table role="grid">
-
-<tbody>
-
-<tr>
-
-<td id="threat-title-category" role="rowheader" tabindex="0"><b>Category</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-category">Repudiation</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-description" role="rowheader" tabindex="0"><b>Description</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-description">Web Application claims that it did not receive data from a source outside the trust boundary. Consider using logging or auditing to record the source, time, and summary of the received data.</td>
-
-</tr>
-
-<tr>
-
-<td id="threat-title-justification" role="rowheader" tabindex="0"><b>Justification</b>:</td>
-
-<td class="infotd" tabindex="0" role="gridcell" headers="threat-title-justification"><no mitigation provided></td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-</div>
 
 [< Resiliency Model](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Resiliency-Model) | [Hosted Service >](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Hosted-Service)
