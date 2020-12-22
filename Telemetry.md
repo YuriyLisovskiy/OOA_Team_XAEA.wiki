@@ -32,8 +32,6 @@ which leads to the metric creation page
 All created metrics can be viewed on Log-based Metrics page.
 ![lbmp](https://i.imgur.com/4GB9d5y.jpg)
 
-Below can be seen graphs depicting 4xx and 5xx response rates in the last 6 days. A spike of 4xx class responses can be seen on Dec 17 at 17:13. Reports regarding this incident can be seen in [Monitoring](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Monitoring) section. 
-
 # Exploring metrics
 
 In the Metrics Explorer tab of Monitoring tool in Google Cloud Platform, we can use previously defined metrics to visualise collected data.
@@ -71,6 +69,10 @@ Similarly, as a metric, we can use user-defined log-based metric.
 In that case, we don't really need to select any of the filters or grouping.
 ![results](https://i.imgur.com/OvZNOek.jpg)
 ![zoomed](https://i.imgur.com/IKQBoYh.jpg)
+
+## Summary
+
+Below can be seen graphs depicting 4xx and 5xx response rates in the last 6 days. A spike of 4xx class responses can be seen on Dec 17 at 17:13. Reports regarding this incident can be seen in [Monitoring](https://github.com/YuriyLisovskiy/OOA_Team_XAEA/wiki/Monitoring) section. 
 
 ![4xx and 5xx](https://i.imgur.com/2XQLQpV.jpg)
 
