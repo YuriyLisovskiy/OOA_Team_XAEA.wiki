@@ -14,13 +14,16 @@ Query builder allows us to find logs that contain the necessary information.
 ![result](https://i.imgur.com/pSBeEPm.jpg)
 
 We can save queries for future use and edit previously saved queries.
+
 ![save](https://i.imgur.com/GhQ64Ig.jpg)
 ![edit](https://i.imgur.com/e6qe4LR.jpg)
 
 "Recent" tab allows to view and run again all of recently ran queries.
+
 ![recent](https://i.imgur.com/6VT8ulK.jpg)
 
 Each log entry contains detailed information that can be used in queries.
+
 ![entry](https://i.imgur.com/l0BMmMO.jpg)
 
 After we created a query that satisfies us, we can create our metric. On the Log Explorer page in the "Actions", we can find a "Create metric"
@@ -30,6 +33,7 @@ which leads to the metric creation page
 ![mcp](https://i.imgur.com/ACvwbL5.jpg)
 
 All created metrics can be viewed on Log-based Metrics page.
+
 ![lbmp](https://i.imgur.com/4GB9d5y.jpg)
 
 # Exploring metrics
@@ -45,6 +49,7 @@ or select the parameters suggested by the system
 ![selected](https://i.imgur.com/j9M1Bl4.jpg)
 
 Here we select resource type and metric that we want to visualise
+
 ![empty](https://i.imgur.com/OpLsBQZ.jpg)
 ![resource](https://i.imgur.com/dY7fWMQ.jpg)
 ![metric](https://i.imgur.com/XqDb1Y7.jpg) 
@@ -67,6 +72,7 @@ Similarly, as a metric, we can use user-defined log-based metric.
 ![lbmm](https://i.imgur.com/sCehChj.jpg)
 
 In that case, we don't really need to select any of the filters or grouping.
+
 ![results](https://i.imgur.com/OvZNOek.jpg)
 ![zoomed](https://i.imgur.com/IKQBoYh.jpg)
 
